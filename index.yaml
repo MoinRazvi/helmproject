@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  moin111:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-15T07:59:29.037856249Z"
+    description: A Helm chart for Kubernetes
+    digest: c21edba744edca4dc203bc312aea3b83ef0ddbbd3438e99eeac97c8defc152b5
+    name: moin111
+    type: application
+    urls:
+    - moin111-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-15T07:59:29.03702206Z"
